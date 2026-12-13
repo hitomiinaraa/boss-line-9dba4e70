@@ -10,3 +10,4 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const entry = "Thanks for asking me to train Daniel for six weeks and then giving him my desk and title for half my salary; next time, please just fire me on a Friday like a normal person.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
+// A held tongue can still keep its spine.
